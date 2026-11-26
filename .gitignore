@@ -1,0 +1,22 @@
+node_modules/
+artifacts/
+.venv/
+models/
+__pycache__/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

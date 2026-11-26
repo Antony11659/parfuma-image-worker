@@ -1,0 +1,14 @@
+{
+  "name": "parfuma-image-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "compose": "node src/cli.js compose",
+    "background": "node src/cli.js background",
+    "fixture": "node test/create-fixture.js",
+    "test": "node --test test/compositor.test.js"
+  },
+  "dependencies": { "sharp": "0.34.5" }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "birefnet-general-lite",
+  "file": "birefnet-general-lite.onnx",
+  "upstreamAsset": "BiRefNet-general-bb_swin_v1_tiny-epoch_232.onnx",
+  "url": "https://github.com/ZhengPeng7/BiRefNet/releases/download/v1/BiRefNet-general-bb_swin_v1_tiny-epoch_232.onnx",
+  "bytes": 224005088,
+  "sha256": "5600024376f572a557870a5eb0afb1e5961636bef4e1e22132025467d0f03333",
+  "upstreamRembgMd5": "4fab47adc4ff364be1713e97b7e66334",
+  "license": "MIT",
+  "licenseEvidence": [
+    "https://github.com/ZhengPeng7/BiRefNet/releases/expanded_assets/v1",
+    "https://github.com/ZhengPeng7/BiRefNet/blob/v1/LICENSE",
+    "https://huggingface.co/ZhengPeng7/BiRefNet_lite"
+  ]
+}

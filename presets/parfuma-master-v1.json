@@ -1,0 +1,27 @@
+{
+  "version": "parfuma-master-v1",
+  "canvas": { "width": 900, "height": 1200 },
+  "background": {
+    "baseColor": "#05010E",
+    "vignetteColor": "#14052B",
+    "vignette": { "centerX": 450, "centerY": 580, "spreadX": 320, "spreadY": 440, "opacity": 0.94 },
+    "halo": {
+      "centerX": 450, "crownY": 163, "radiusX": 392, "radiusY": 408,
+      "coreColor": "#DF79FF", "coreWidth": 2.4, "coreOpacity": 0.84,
+      "glowColor": "#960EFF", "glowWidth": 27, "glowOpacity": 0.82,
+      "falloffRadiusRatio": 0.7, "fadeStartY": 340, "fadeEndY": 690, "sideIntensity": 0.22
+    },
+    "floor": {
+      "centerX": 450, "horizonY": 930, "spreadX": 235, "spreadY": 82, "aboveHorizonSpreadRatio": 0.52,
+      "glowColor": "#8D12EB", "glowOpacity": 0.78,
+      "lineColor": "#DE64FF", "lineWidth": 2.3, "lineOpacity": 0.5
+    }
+  },
+  "framing": {
+    "standard": { "maxWidth": 600, "maxHeight": 910, "baseY": 1030 },
+    "broad": { "maxWidth": 600, "maxHeight": 825, "baseY": 1004 }
+  },
+  "shadow": { "color": "#030105", "opacity": 0.78, "widthRatio": 0.28, "spreadY": 6, "offsetY": 0 },
+  "reflection": { "opacity": 0.31, "sourceFraction": 0.44, "verticalScale": 0.42, "blur": 2.5, "fadePower": 1.65 },
+  "webp": { "minQuality": 60, "maxQuality": 100, "effort": 5, "smartSubsample": true }
+}
